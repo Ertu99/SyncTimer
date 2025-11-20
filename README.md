@@ -117,7 +117,3 @@ Config dosyası GitHub'a yüklenmediği için Mac'te manuel olarak kopyalamanız
 3. Süre bittiğinde otomatik olarak dinlenme moduna geçer
 4. "Geçmiş" butonundan geçmiş kayıtlarınızı görün
 5. Notlar ekleyebilirsiniz
-
-## Lisans
-
-MIT
