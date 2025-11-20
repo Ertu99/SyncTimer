@@ -2,6 +2,8 @@
 
 Çapraz platform (Windows & macOS) Pomodoro zamanlayıcı uygulaması. Firebase ile veri senkronizasyonu.
 
+![SyncTimer App Preview](screenshots/app-preview.webp)
+
 ## Özellikler
 
 - ⏱️ Ayarlanabilir çalışma ve dinlenme süreleri
